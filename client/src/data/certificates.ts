@@ -16,6 +16,18 @@ export type Certificate = {
 
 export const certificates: Certificate[] = [
   {
+    id: 'everest-engineering-internship',
+    title: 'Software Developer Intern',
+    issuer: 'Everest Engineering',
+    issuerType: 'Bangalore',
+    startDate: '2025-02-01',
+    durationNote: 'Present',
+    summary:
+      'Building Everest Canteen, a cross-platform ordering app for office staff, across the React Native client, Firebase backend and Razorpay payments.',
+    skills: ['React Native', 'TypeScript', 'Firebase', 'Razorpay'],
+    accentColors: ['#0f766e', '#14b8a6'],
+  },
+  {
     id: 'hitloop-internship',
     title: 'Software Development Intern',
     issuer: 'HITLOOP',
