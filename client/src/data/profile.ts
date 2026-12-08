@@ -18,7 +18,7 @@ export const navSections = ['About', 'Education', 'Projects', 'Certificates', 'C
 export type SkillGroup = { title: string; items: string[] };
 
 export const skillGroups: SkillGroup[] = [
-  { title: 'Frontend', items: ['React', 'React Native', 'TypeScript', 'JavaScript', 'HTML & CSS'] },
-  { title: 'Backend & data', items: ['Node.js', 'Express', 'Firebase', 'Firestore', 'SQL', 'Java'] },
+  { title: 'Frontend', items: ['React', 'React Native', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'HTML & CSS'] },
+  { title: 'Backend & data', items: ['Node.js', 'Express', 'Firebase', 'Firestore', 'Supabase', 'PostgreSQL', 'SQL', 'Java'] },
   { title: 'Payments', items: ['Stripe', 'Razorpay'] },
 ];
